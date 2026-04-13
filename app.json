@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MyTodoApp",
+    "slug": "my-todo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vincent.simpletodo"
+    }
+  }
+}
